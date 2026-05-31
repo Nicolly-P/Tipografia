@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #f7f0ff, #ece0ff, #e5d5ff
+    );
+
+    color:#3f3152;
+    padding:40px;
+    min-height:100vh;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:3rem;
+    color:#6d4ba3;
+    text-shadow: 2px 2px 8px rgba(109,75,163,0.15);
+}
+
+.fonte{
+    background:white;
+    max-width:900px;
+    margin:25px auto;
+    padding:30px;
+    border-radius:18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.fonte:hover{
+    transform:translateY(-5px);
+    box-shadow: 0 8px 25px rgba(109,75,163,0.15);
+}
+
+.fonte h2{
+    margin-bottom:18px;
+    font-size:1.8rem;
+}
+
+.fonte p{
+    line-height:1.7;
+    margin-bottom:12px;
+}
+
+.serif{
+    border-left:8px solid #8f6ad9;
+}
+
+.sans{
+    border-left:8px solid #b185ff;
+}
+
+.mono{
+    border-left:8px solid #9d4edd;
+}
+
+.cursiva{
+    border-left:8px solid #c77dff;
+}
+
+.serif h2{
+    font-family: serif;
+    color:#6d4ba3;
+}
+
+.sans h2{
+    font-family: sans-serif;
+    color:#7b57b5;
+}
+
+.mono h2{
+    font-family: monospace;
+    color:#8a4fd1;
+}
+
+.cursiva h2{
+    font-family: cursive;
+    color:#b05cff;
+}
